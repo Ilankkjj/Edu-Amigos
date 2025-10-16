@@ -1,52 +1,95 @@
+/*Fontes*/
+
+/*Nunito Normal*/
+        @font-face {
+            font-family: 'Nunito';
+            src: url(Fonts/Nunito-VariableFont_wght.woff2) format('truetype');
+
+            font-weight: 200 1000;
+            font-style: normal;
+        }
+
+/*Nunito Itálico*/
+
+    @font-face {
+            font-family: 'Nunito';
+            src: url(Fonts/Nunito-Italic-VariableFont_wght.woff2) format('truetype');
+            
+            font-weight: 200 1000;
+            font-style: italic;
+    }
+
+
+html {
+    height:100%;
+    margin: 0;
+    padding: 0;
+}
+
 body {
     min-height: 100vh;
     margin: 0;
-
     display: flex;
     justify-content: center;
     align-items: center;
+    font-family: 'Nunito', sans-serif;
+    font-weight: 400;
+
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-repeat: no-repeat;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+
+    -webkit-font-smoothing: antialised;
+    -moz-osx-font-smoothing: grayscale;
 }
 
 .box-cadastro {
-    border: 1px black solid;
+    box-shadow: 3px 3px 3px 3px rgba(0, 0, 0, 0.2);
     padding:20px;
-    width: 450px;
+    width: 500px;
     height: 320px;
     background-color: #EAE0D5;
-    border-radius: 3.5%;
     gap: 15px;
     align-items: center;
-
     display: flex;
     flex-direction: column;
+    border-radius: 10px;
 }
 
 .centralizar-elementos {
-
     align-items: center;
     justify-content: center;
     display: flex;
+    margin-top: 15px;
 }
 
 .form-input {
-    width: 100%;
+    width: 350PX;
     padding: 12px 15px;
     margin-bottom: 15px;
     box-sizing: border-box;
-
-    border: 2x solid #ccc;
-    border-radius: 8px;
+    text-align: left;
+    border: 2x solid #eb1818;
+    border-radius: 6px;
     background: color #f8f8f8;
+    font-size: 16px;
+    box-shadow: 2px 2px 2px rgba(0, 0, 0, 0.1);
 }
 
 .botao-envio-formulario {
+    background-color: #007bff;
+    color: white;
+    padding: 12px 100px;
+    border-radius: 5px;
+    font-size: 16px;
+    text-decoration: none; /* Remove o sublinhado */
+    display: inline-block;
+}
 
-    align-items: center;
-    width: 230px;
-    height: 50px;
-    align-items: center;
-    cursor: pointer;
-    border-radius: 15px;
-
-    background-color: rgb(36, 91, 186);
+.botao-envio-formulario:hover{
+    background-color: rgb(73, 140, 255);
 }
